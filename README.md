@@ -1,65 +1,108 @@
-# Manan Shah
+<p align="center">
+  <img src="assets/banner.svg" alt="Manan Shah — engineer, cross-platform products: browser interfaces, services, native clients, and the systems that run them" width="100%">
+</p>
 
-I build full-stack and cross-platform products with an emphasis on useful interfaces, clear trust boundaries, and architecture that can be independently inspected and run.
+<p align="center">
+  <a href="#live-demos">Live demos</a> &nbsp;·&nbsp;
+  <a href="#how-they-are-built">How they are built</a> &nbsp;·&nbsp;
+  <a href="#toolbox">Toolbox</a> &nbsp;·&nbsp;
+  <a href="https://www.ritechy.com">ritechy.com</a>
+</p>
 
-My work spans JavaScript, Python, C#, Kotlin, and Swift, with Node, FastAPI, PostgreSQL, SQLite, Docker, and native Android, Windows, and Apple clients.
+---
 
-**Five interactive demos — no account, credentials, or private network required.**
+## Live demos
 
-## Selected work
+Five products I designed and built, running in your browser on synthetic data. **No sign-up, no API key, no private network.** Each one is the product's own interface talking to fixtures inside the page, so what you click is what the software does.
 
-### ClipVault
+<a href="https://care-relay-demo-git-demo-hypers-projects-e55131ba.vercel.app/"><img src="assets/care-relay.png" alt="CareRelay: a patient request moving through a network of pharmacies, clinics, a hospital, a registry and an insurer, with the agent-to-agent transcript beside it" width="100%"></a>
 
-Private clipboard history, file handoff and a client-encrypted vault across your own devices. A dependency-free Node 24 server with SQLite, live SSE updates, resumable uploads, and Android, Apple and Windows companions.
+### CareRelay — a consent-aware care network
 
-`Node 24` `SQLite` `WebCrypto` `SSE` `Kotlin` `Swift` `C#`
+One patient question crosses eleven organisations: a patient hub, care registry, hospital, clinic, diagnostics lab, three pharmacies, blood centre, donor circle and insurer. The relay shows exactly which agent speaks to which, what they exchange, and where the patient says yes. Under the demo, each organisation keeps its own data, keys and message contract.
 
-[Live demo](https://clipvault-demo.vercel.app) — a synthetic product tour; the vault runs the real WebCrypto operations in your browser. Source release private.
+`Node 22` · `PostgreSQL` · `ES256 / JWKS` · `vanilla JS` · `Docker`
 
-### Jarvis
+**[Open the demo →](https://care-relay-demo-git-demo-hypers-projects-e55131ba.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/care-relay) &nbsp;·&nbsp; demo account `CR-1003` / `demo-rossi`
 
-A voice-centric assistant built around a FastAPI brain, offline speech components, optional model-provider routing and native clients. The demo is an isolated reactor walkthrough that never records audio or reaches a private assistant.
+<a href="https://clipvault-demo-git-demo-hypers-projects-e55131ba.vercel.app/"><img src="assets/clipvault.png" alt="ClipVault: sending a clip from a laptop and watching it arrive on a phone and an iPad, with the vault beside it" width="100%"></a>
 
-`Python` `FastAPI` `Kotlin` `C#` `speech`
+### ClipVault — your clipboard, on your own devices
 
-[Live demo](https://jarvis-demo-git-demo-hypers-projects-e55131ba.vercel.app) · [Source](https://github.com/hyperhacker281/jarvis)
+Private clipboard history and a client-encrypted vault across phone, tablet, laptop and desktop. The demo runs the real WebCrypto vault in your browser: the password never leaves the page, and the server only ever holds ciphertext.
 
-### DevCon
+`Node 24` · `SQLite` · `WebCrypto` · `SSE` · `Kotlin` · `Swift` · `C#`
 
-One device-control interface across Android, Windows and iPadOS, with explicit discovery, pairing, capability-scoped sessions and step-up confirmation for sensitive actions.
+**[Open the demo →](https://clipvault-demo-git-demo-hypers-projects-e55131ba.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/clipvault)
 
-`Kotlin` `C#` `Swift` `mTLS` `pairing`
+<a href="https://devcon-demo-git-demo-hypers-projects-e55131ba.vercel.app/"><img src="assets/devcon.png" alt="DevCon: a live phone screen inside the desktop app, with files, photos, messages and a control toolbar" width="100%"></a>
 
-[Live demo](https://devcon-demo-git-demo-hypers-projects-e55131ba.vercel.app) · [Source](https://github.com/hyperhacker281/devcon) · Demo password `demo123`
+### DevCon — one interface for your own devices
 
-### CareRelay
+Control an Android phone, a Windows laptop and an iPad from one place: discover, pair, then open files, photos, messages and a live screen — with capability-scoped sessions and a second confirmation for sensitive actions. The demo mirrors a synthetic phone in the page.
 
-Consent-aware coordination across independent care services: eleven frontends and ten Node APIs, with each organisation owning its own data, keys and message contract. The hosted demo is one local hospital site running on synthetic data.
+`Kotlin` · `C#` · `Swift` · `mTLS` · `pairing`
 
-`Node 22` `PostgreSQL` `Docker` `ES256` `Vercel`
+**[Open the demo →](https://devcon-demo-git-demo-hypers-projects-e55131ba.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/devcon) &nbsp;·&nbsp; demo password `demo123`
 
-[Live demo](https://care-relay-demo-vert.vercel.app) · Front desk code `front-desk-demo` · Source release private.
+<a href="https://jarvis-demo-git-demo-hypers-projects-e55131ba.vercel.app/"><img src="assets/jarvis.png" alt="Jarvis: a glowing voice reactor, example commands and a structured response panel" width="100%"></a>
 
-### MayorShield (Strazce)
+### Jarvis — a voice interface for the systems you already run
 
-Municipal comment triage with campaign-velocity signals, evidence exports and a fact-check widget, designed so a person reviews every action. The demo is fictional end to end.
+Speech and typed commands become answers, service checks, timers and media controls. Offline speech components and optional model routing keep the assistant, its memory and its integrations on hardware you control. The demo is a deterministic reactor with example commands, including generating a résumé for a job.
 
-`Node` `SQLite` `static clients` `human-in-the-loop`
+`Python` · `FastAPI` · `Kotlin` · `C#` · `speech`
 
-[Live demo](https://mayorshield-demo.vercel.app) — synthetic comments, no live account or real council data. Source release private.
+**[Open the demo →](https://jarvis-demo-git-demo-hypers-projects-e55131ba.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/jarvis)
 
-## Engineering focus
+<a href="https://mayorshield-demo-git-demo-hypers-projects-e55131ba.vercel.app/"><img src="assets/mayorshield.png" alt="Strážce starosty: the review queue of an invented town, a threat flagged with its sentence highlighted, and Approve, Dismiss and Category controls" width="100%"></a>
 
-- **Cross-platform products:** shared product ideas implemented across web, Android, Windows, and Apple clients.
-- **Distributed systems:** independently running services, explicit interfaces, access boundaries, and per-service data ownership.
-- **Self-hosted software:** Docker-based deployment, private-network access, documented operational tradeoffs, and safe public demonstration paths.
-- **Engineering evidence:** setup steps, test commands, architecture notes, and honest documentation of current limitations in every release.
+### Strážce starosty — a mayor's monitoring and decision workspace
 
-## About the demos
+What people say about a small town, what needs a human decision, and what the town's own documents say. Every flagged post shows the sentence that triggered it and waits for a person to confirm, dismiss or escalate. It also runs the Act 106 mailbox, proof files for the police and a knowledge base of town documents. The town, its people and its paperwork are invented.
 
-All five are static builds with generated data. They do not reach a real backend, account, device, or private network. ClipVault, CareRelay and MayorShield are private source releases; I am happy to walk through the code, tests and architecture in a conversation.
+`FastAPI` · `SQLite` · `vanilla JS` · `human-in-the-loop`
 
-## Explore
+**[Open the demo →](https://mayorshield-demo-git-demo-hypers-projects-e55131ba.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/mayorshield)
 
-- [Public repositories](https://github.com/hyperhacker281?tab=repositories)
-- [Ritechy website](https://www.ritechy.com)
+### Demo credentials
+
+| Demo | How to get in |
+| --- | --- |
+| CareRelay | Patient hub: `CR-1003` / `demo-rossi` (a second account is `CR-1001` / `demo-morgan`) |
+| ClipVault | Opens on the interactive tour; the vault takes a passphrase you choose |
+| DevCon | Phone and laptop unlock with `demo123` |
+| Jarvis | Click the reactor or pick an example command |
+| Strážce starosty | Credentials are pre-filled — press **Enter the demo** |
+
+---
+
+## How they are built
+
+- **The demo is the product's front end.** Each repository ships the real HTML, CSS and JavaScript, plus an in-page layer that answers API calls from sample data. No backend, scraper, mailbox or private network is reachable from the published page — the test suites assert that nothing leaves the browser.
+- **Trust boundaries are explicit.** Consent tokens per organisation, encrypted vaults where the server cannot read the plaintext, capability-scoped device sessions, and a human verdict before anything leaves a review queue.
+- **Native where the browser stops.** Kotlin on Android, Swift on iOS and iPadOS, C# on Windows, sharing one protocol and one product idea with the web client.
+- **Evidence over adjectives.** Every repository documents what it does, how to run it, what the tests cover, and — in its own words — what it does not do.
+
+---
+
+## Toolbox
+
+| | |
+| --- | --- |
+| **Languages** | JavaScript / TypeScript, Python, Kotlin, Swift, C# |
+| **Services & data** | Node, FastAPI, PostgreSQL, SQLite, SSE, Docker |
+| **Clients** | Browser, Android, iOS / iPadOS, Windows |
+| **Security & interfaces** | WebCrypto, ES256 / JWKS, mTLS, pairing protocols, OAuth-style consent flows |
+| **Delivery** | Vercel, Linux, self-hosted deployment, end-to-end tests in CI |
+
+---
+
+<p align="center">
+  <sub>Every demo is synthetic end to end: invented people, posts, documents and devices. The customer-facing systems behind these prototypes are private, and none of them is reachable from this page.</sub>
+</p>
+
+<p align="center">
+  <a href="https://www.ritechy.com">ritechy.com</a> &nbsp;·&nbsp;
+  <a href="https://github.com/hyperhacker281?tab=repositories">All repositories</a>
+</p>
