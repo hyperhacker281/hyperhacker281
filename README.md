@@ -15,7 +15,7 @@
 
 Five products I designed and built, running in your browser on synthetic data. **No sign-up, no API key, no private network.** Each one is the product's own interface talking to fixtures inside the page, so what you click is what the software does.
 
-<a href="https://care-relay-demo-git-demo-hypers-projects-e55131ba.vercel.app/"><img src="assets/care-relay.png" alt="CareRelay: a patient request moving through a network of pharmacies, clinics, a hospital, a registry and an insurer, with the agent-to-agent transcript beside it" width="100%"></a>
+<a href="https://carerelay.manan-shah.tech/"><img src="assets/care-relay.png" alt="CareRelay: a patient request moving through a network of pharmacies, clinics, a hospital, a registry and an insurer, with the agent-to-agent transcript beside it" width="100%"></a>
 
 ### CareRelay — a consent-aware care network
 
@@ -23,9 +23,9 @@ One patient question crosses eleven organisations: a patient hub, care registry,
 
 `Node 22` · `PostgreSQL` · `ES256 / JWKS` · `vanilla JS` · `Docker`
 
-**[Open the demo →](https://care-relay-demo-git-demo-hypers-projects-e55131ba.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/care-relay) &nbsp;·&nbsp; demo account `CR-1003` / `demo-rossi`
+**[Open the demo →](https://carerelay.manan-shah.tech/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/care-relay) &nbsp;·&nbsp; demo account `CR-1003` / `demo-rossi`
 
-<a href="https://clipvault-demo-git-demo-hypers-projects-e55131ba.vercel.app/"><img src="assets/clipvault.png" alt="ClipVault: sending a clip from a laptop and watching it arrive on a phone and an iPad, with the vault beside it" width="100%"></a>
+<a href="https://clipvault.manan-shah.tech/"><img src="assets/clipvault.png" alt="ClipVault: sending a clip from a laptop and watching it arrive on a phone and an iPad, with the vault beside it" width="100%"></a>
 
 ### ClipVault — your clipboard, on your own devices
 
@@ -33,9 +33,9 @@ Private clipboard history and a client-encrypted vault across phone, tablet, lap
 
 `Node 24` · `SQLite` · `WebCrypto` · `SSE` · `Kotlin` · `Swift` · `C#`
 
-**[Open the demo →](https://clipvault-demo-git-demo-hypers-projects-e55131ba.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/clipvault)
+**[Open the demo →](https://clipvault.manan-shah.tech/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/clipvault)
 
-<a href="https://devcon-demo-git-demo-hypers-projects-e55131ba.vercel.app/"><img src="assets/devcon.png" alt="DevCon: a live phone screen inside the desktop app, with files, photos, messages and a control toolbar" width="100%"></a>
+<a href="https://devcon.manan-shah.tech/"><img src="assets/devcon.png" alt="DevCon: a live phone screen inside the desktop app, with files, photos, messages and a control toolbar" width="100%"></a>
 
 ### DevCon — one interface for your own devices
 
@@ -43,9 +43,9 @@ Control an Android phone, a Windows laptop and an iPad from one place: discover,
 
 `Kotlin` · `C#` · `Swift` · `mTLS` · `pairing`
 
-**[Open the demo →](https://devcon-demo-git-demo-hypers-projects-e55131ba.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/devcon) &nbsp;·&nbsp; demo password `demo123`
+**[Open the demo →](https://devcon.manan-shah.tech/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/devcon) &nbsp;·&nbsp; demo password `demo123`
 
-<a href="https://jarvis-demo-git-demo-hypers-projects-e55131ba.vercel.app/"><img src="assets/jarvis.png" alt="Jarvis: a glowing voice reactor, example commands and a structured response panel" width="100%"></a>
+<a href="https://jarvis.manan-shah.tech/"><img src="assets/jarvis.png" alt="Jarvis: a glowing voice reactor, example commands and a structured response panel" width="100%"></a>
 
 ### Jarvis — a voice interface for the systems you already run
 
@@ -53,9 +53,9 @@ Speech and typed commands become answers, service checks, timers and media contr
 
 `Python` · `FastAPI` · `Kotlin` · `C#` · `speech`
 
-**[Open the demo →](https://jarvis-demo-git-demo-hypers-projects-e55131ba.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/jarvis)
+**[Open the demo →](https://jarvis.manan-shah.tech/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/jarvis)
 
-<a href="https://mayorshield-demo-git-demo-hypers-projects-e55131ba.vercel.app/"><img src="assets/mayorshield.png" alt="Strážce starosty: the review queue of an invented town, a threat flagged with its sentence highlighted, and Approve, Dismiss and Category controls" width="100%"></a>
+<a href="https://strazce.manan-shah.tech/"><img src="assets/mayorshield.png" alt="Strážce starosty: the review queue of an invented town, a threat flagged with its sentence highlighted, and Approve, Dismiss and Category controls" width="100%"></a>
 
 ### Strážce starosty — a mayor's monitoring and decision workspace
 
@@ -63,7 +63,7 @@ What people say about a small town, what needs a human decision, and what the to
 
 `FastAPI` · `SQLite` · `vanilla JS` · `human-in-the-loop`
 
-**[Open the demo →](https://mayorshield-demo-git-demo-hypers-projects-e55131ba.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/mayorshield)
+**[Open the demo →](https://strazce.manan-shah.tech/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/mayorshield)
 
 ### Demo credentials
 
