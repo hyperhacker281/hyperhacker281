@@ -6,7 +6,7 @@
   <a href="#live-demos">Live demos</a> &nbsp;·&nbsp;
   <a href="#how-they-are-built">How they are built</a> &nbsp;·&nbsp;
   <a href="#toolbox">Toolbox</a> &nbsp;·&nbsp;
-  <a href="https://www.ritechy.com">ritechy.com</a>
+  <a href="https://manan-shah.tech">manan-shah.tech</a>
 </p>
 
 ---
@@ -103,6 +103,6 @@ What people say about a small town, what needs a human decision, and what the to
 </p>
 
 <p align="center">
-  <a href="https://www.ritechy.com">ritechy.com</a> &nbsp;·&nbsp;
+  <a href="https://manan-shah.tech">manan-shah.tech</a> &nbsp;·&nbsp;
   <a href="https://github.com/hyperhacker281?tab=repositories">All repositories</a>
 </p>
