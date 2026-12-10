@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="670" viewBox="0 0 1400 670" role="img" aria-label="Encore: a self-hosted music library with AI-assisted discovery and a weekly mix">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111225"/><stop offset="1" stop-color="#24204a"/></linearGradient>
+    <linearGradient id="cover" x2="1" y2="1"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+    <style>
+      .title{font:600 42px Manrope,sans-serif;fill:#f5f3ff}.sub{font:20px 'IBM Plex Mono',monospace;fill:#b7b2d5}.label{font:600 19px Manrope,sans-serif;fill:#f5f3ff}.small{font:14px 'IBM Plex Mono',monospace;fill:#b7b2d5}.card{fill:#ffffff08;stroke:#a78bfa44;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1400" height="670" fill="url(#bg)"/>
+  <text x="70" y="78" class="title">Encore</text>
+  <text x="70" y="112" class="sub">Your music, your library, a little help finding the next track.</text>
+  <g transform="translate(70 165)">
+    <rect width="390" height="390" rx="12" fill="url(#cover)"/>
+    <circle cx="195" cy="170" r="80" fill="#111225" fill-opacity=".3"/>
+    <path d="M175 115L245 170L175 225Z" fill="#f5f3ff"/>
+    <text x="28" y="350" class="label">Weekly discovery</text>
+    <text x="28" y="376" class="small">A fresh sequence from your own library</text>
+    <rect x="0" y="420" width="390" height="8" rx="4" fill="#ffffff20"/>
+    <rect x="0" y="420" width="214" height="8" rx="4" fill="#a78bfa"/>
+  </g>
+  <g transform="translate(540 165)">
+    <g><rect width="760" height="76" rx="5" class="card"/><circle cx="45" cy="38" r="18" fill="#a78bfa"/><text x="88" y="34" class="label">Midnight city lights</text><text x="88" y="57" class="small">Synthwave · library track</text><path d="M690 28v20m16-20v20m16-20v20" stroke="#67e8f9" stroke-width="4"/></g>
+    <g transform="translate(0 100)"><rect width="760" height="76" rx="5" class="card"/><circle cx="45" cy="38" r="18" fill="#67e8f9"/><text x="88" y="34" class="label">Slow morning</text><text x="88" y="57" class="small">Ambient · AI-assisted discovery</text><path d="M690 28v20m16-20v20m16-20v20" stroke="#a78bfa" stroke-width="4"/></g>
+    <g transform="translate(0 200)"><rect width="760" height="76" rx="5" class="card"/><circle cx="45" cy="38" r="18" fill="#f0abfc"/><text x="88" y="34" class="label">Open skies</text><text x="88" y="57" class="small">Indie · stored on your server</text><path d="M690 28v20m16-20v20m16-20v20" stroke="#f0abfc" stroke-width="4"/></g>
+    <g transform="translate(0 320)"><rect width="760" height="140" rx="5" class="card"/><text x="28" y="42" class="label">Self-hosted, from files to playback</text><text x="28" y="72" class="small">Navidrome · FastAPI player · Oracle ADB</text><text x="28" y="100" class="small">Music discovery that works with what you already own</text></g>
+  </g>
+</svg>

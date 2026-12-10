@@ -64,6 +64,6 @@
     <text x="96" y="256" fill="#b8c6da" font-size="27" font-weight="400">Browser interfaces, services, native clients,</text>
     <text x="96" y="292" fill="#b8c6da" font-size="27" font-weight="400">and the systems that run them.</text>
     <rect x="96" y="328" width="46" height="3" rx="1.5" fill="url(#accent)" fill-opacity="0.9"/>
-    <text x="160" y="336" fill="#8fa3bd" font-size="19" font-weight="450">Five live demos below — no account, no keys, no private network.</text>
+    <text x="160" y="336" fill="#8fa3bd" font-size="19" font-weight="450">Eight live demos below — no account, no keys, no private network.</text>
   </g>
 </svg>

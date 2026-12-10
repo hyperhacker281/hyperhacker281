@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="670" viewBox="0 0 1400 670" role="img" aria-label="Buds Relay: five devices connected through an animated multipoint handoff switchboard">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07151f"/><stop offset="1" stop-color="#102a38"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#75e6c2" stop-opacity=".2"/><stop offset="1" stop-color="#75e6c2" stop-opacity="0"/></radialGradient>
+    <style>
+      .title{font:600 42px 'Space Grotesk',sans-serif;fill:#eaf4f1}.sub{font:20px 'IBM Plex Mono',monospace;fill:#91a8b1}.device{font:600 20px 'Space Grotesk',sans-serif;fill:#eaf4f1}.small{font:14px 'IBM Plex Mono',monospace;fill:#91a8b1}.mint{fill:#75e6c2}.line{stroke:#24404d;stroke-width:2}.card{fill:#0b202c;stroke:#24404d;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1400" height="670" fill="url(#bg)"/>
+  <circle cx="700" cy="290" r="330" fill="url(#glow)"/>
+  <text x="70" y="78" class="title">Buds Relay</text>
+  <text x="70" y="112" class="sub">Your earbuds, already on the next screen.</text>
+  <g transform="translate(0 35)">
+    <path d="M235 290H1165M420 240L700 290L980 240M420 390L700 290L980 390" fill="none" class="line"/>
+    <path d="M420 240L700 290L980 390" fill="none" stroke="#75e6c2" stroke-opacity=".55" stroke-width="3" stroke-dasharray="8 12"/>
+    <g transform="translate(610 215)">
+      <rect x="-8" y="0" width="36" height="70" rx="18" fill="none" stroke="#eaf4f1" stroke-width="3"/>
+      <rect x="10" y="55" width="10" height="44" rx="5" fill="#75e6c2"/>
+      <rect x="128" y="0" width="36" height="70" rx="18" fill="none" stroke="#eaf4f1" stroke-width="3"/>
+      <rect x="140" y="55" width="10" height="44" rx="5" fill="#75e6c2"/>
+      <text x="-30" y="126" class="device">realme Buds Air 7</text>
+      <text x="5" y="151" class="small">Coordinated handoff</text>
+    </g>
+    <g transform="translate(80 170)"><rect width="290" height="140" rx="5" class="card"/><text x="24" y="42" class="device">iPad</text><text x="24" y="72" class="small">Reserved connection</text><circle cx="254" cy="34" r="6" class="mint"/></g>
+    <g transform="translate(320 390)"><rect width="290" height="140" rx="5" class="card"/><text x="24" y="42" class="device">Windows</text><text x="24" y="72" class="small">YouTube</text><text x="24" y="108" class="small">Ready to play</text></g>
+    <g transform="translate(555 470)"><rect width="290" height="140" rx="5" class="card"/><text x="24" y="42" class="device">macOS</text><text x="24" y="72" class="small">Design review</text><text x="24" y="108" class="small">Playing</text><circle cx="254" cy="34" r="6" class="mint"/></g>
+    <g transform="translate(790 390)"><rect width="290" height="140" rx="5" class="card"/><text x="24" y="42" class="device">Android</text><text x="24" y="72" class="small">Music</text><text x="24" y="108" class="small">Connecting next</text></g>
+    <g transform="translate(1030 170)"><rect width="290" height="140" rx="5" class="card"/><text x="24" y="42" class="device">Linux</text><text x="24" y="72" class="small">Video call</text><text x="24" y="108" class="small">Ready when you are</text></g>
+  </g>
+</svg>

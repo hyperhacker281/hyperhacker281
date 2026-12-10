@@ -13,7 +13,27 @@
 
 ## Live demos
 
-Five products I designed and built, running in your browser on synthetic data. **No sign-up, no API key, no private network.** Each one is the product's own interface talking to fixtures inside the page, so what you click is what the software does.
+Eight products I designed and built, running in your browser on synthetic data. **No sign-up, no API key, no private network.** Each one is the product's own interface talking to fixtures inside the page, so what you click is what the software does.
+
+<a href="https://buds-relay.vercel.app"><img src="assets/buds-relay.svg" alt="Buds Relay: five devices connected through a coordinated multipoint handoff switchboard" width="100%"></a>
+
+### Buds Relay — your earbuds, already on the next screen
+
+A five-device switchboard for realme Buds Air 7. Start music, a video or a call and watch the coordinator disconnect the old device, confirm the slot is clear, then connect the new one. Noise control, six-band EQ and per-bud gestures synchronize across controllers. The demo slows the handoff down so you can follow every step.
+
+`Bluetooth` · `Kotlin` · `Swift` · `C#` · `Python` · `SSE`
+
+**[Try the animated handoff →](https://buds-relay.vercel.app)**
+
+<a href="https://dente-battery-widget.vercel.app"><img src="assets/dente.svg" alt="Dente: an 80 percent charging limit with Top Up, Sailing and heat protection controls" width="100%"></a>
+
+### Dente — precision charging, local by design
+
+An Apple Silicon MacBook charging controller that puts a daily limit beside one-time Top Up, Sailing, heat protection and adapter discharge. Battery data and charging decisions stay on the Mac through a bundled local `batt` engine. The demo turns those behaviors into an animated battery instrument you can operate yourself.
+
+`SwiftUI` · `IOKit / SMC` · `LaunchDaemon` · `local batt`
+
+**[Try the battery instrument →](https://dente-battery-widget.vercel.app)**
 
 <a href="https://carerelay.manan-shah.tech/"><img src="assets/care-relay.png" alt="CareRelay: a patient request moving through a network of pharmacies, clinics, a hospital, a registry and an insurer, with the agent-to-agent transcript beside it" width="100%"></a>
 
@@ -55,6 +75,16 @@ Speech and typed commands become answers, service checks, timers and media contr
 
 **[Open the demo →](https://jarvis.manan-shah.tech/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/jarvis)
 
+<a href="https://encore.manan-shah.tech/"><img src="assets/encore.svg" alt="Encore: a self-hosted music library with AI-assisted discovery and a weekly mix" width="100%"></a>
+
+### Encore — your music, with a fresh way to discover it
+
+A self-hosted music library and player built around the files you already own. Navidrome and a FastAPI player serve the collection, while AI-assisted discovery helps shape a weekly mix. The offline demo walks through library playback and discovery without asking for a server, account or music credential.
+
+`Navidrome` · `FastAPI` · `Oracle ADB` · `music discovery`
+
+**[Explore Encore →](https://encore.manan-shah.tech/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/encore)
+
 <a href="https://strazce.manan-shah.tech/"><img src="assets/mayorshield.png" alt="Strážce starosty: the review queue of an invented town, a threat flagged with its sentence highlighted, and Approve, Dismiss and Category controls" width="100%"></a>
 
 ### Strážce starosty — a mayor's monitoring and decision workspace
@@ -74,6 +104,9 @@ What people say about a small town, what needs a human decision, and what the to
 | DevCon | Phone and laptop unlock with `demo123` |
 | Jarvis | Click the reactor or pick an example command |
 | Strážce starosty | Credentials are pre-filled — press **Enter the demo** |
+| Encore | Open the library and explore playback or weekly discovery |
+| Buds Relay | Choose **Watch automatic handoff**, or press **Play here** on any device |
+| Dente | Move the charge-limit slider, then try Top Up, Sailing or heat simulation |
 
 ---
 
