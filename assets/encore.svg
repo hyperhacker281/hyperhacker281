@@ -24,4 +24,10 @@
     <g transform="translate(0 200)"><rect width="760" height="76" rx="5" class="card"/><circle cx="45" cy="38" r="18" fill="#f0abfc"/><text x="88" y="34" class="label">Open skies</text><text x="88" y="57" class="small">Indie · stored on your server</text><path d="M690 28v20m16-20v20m16-20v20" stroke="#f0abfc" stroke-width="4"/></g>
     <g transform="translate(0 320)"><rect width="760" height="140" rx="5" class="card"/><text x="28" y="42" class="label">Self-hosted, from files to playback</text><text x="28" y="72" class="small">Navidrome · FastAPI player · Oracle ADB</text><text x="28" y="100" class="small">Music discovery that works with what you already own</text></g>
   </g>
+  <g transform="translate(1080 580)" fill="#67e8f9">
+    <rect x="0" y="0" width="6" height="18" rx="3"><animate attributeName="height" values="8;28;8" dur="1.2s" repeatCount="indefinite"/></rect>
+    <rect x="14" y="0" width="6" height="18" rx="3"><animate attributeName="height" values="24;8;24" dur="1.2s" repeatCount="indefinite"/></rect>
+    <rect x="28" y="0" width="6" height="18" rx="3"><animate attributeName="height" values="12;30;12" dur="1.2s" repeatCount="indefinite"/></rect>
+    <rect x="42" y="0" width="6" height="18" rx="3"><animate attributeName="height" values="22;10;22" dur="1.2s" repeatCount="indefinite"/></rect>
+  </g>
 </svg>

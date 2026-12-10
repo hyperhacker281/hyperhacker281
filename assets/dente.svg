@@ -30,4 +30,10 @@
     <g transform="translate(340 142)"><rect width="310" height="112" rx="5" class="card"/><text x="24" y="40" class="label">Adapter control</text><text x="24" y="70" class="small">Discharge while plugged in</text></g>
     <g transform="translate(0 284)"><rect width="650" height="112" rx="5" class="card"/><text x="24" y="40" class="label">No account. No remote service.</text><text x="24" y="70" class="small">SwiftUI · local batt engine · IOKit / SMC</text></g>
   </g>
+  <rect x="0" y="310" width="288" height="48" rx="6" fill="#2879ff" opacity=".25">
+    <animate attributeName="width" values="288;360;288" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="12" cy="334" r="6" fill="#f8fafb">
+    <animate attributeName="cx" values="12;348;12" dur="6s" repeatCount="indefinite"/>
+  </circle>
 </svg>
