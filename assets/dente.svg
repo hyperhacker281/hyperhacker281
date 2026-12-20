@@ -1,39 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="670" viewBox="0 0 1400 670" role="img" aria-label="Dente: an 80 percent charging limit with Top Up, Sailing and heat protection controls">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="670" viewBox="0 0 1400 670" role="img" aria-labelledby="title desc">
+  <title id="title">Dente — charging that respects a daily limit</title>
+  <desc id="desc">The battery fills to eighty percent, charging pauses, a one-time Top Up fills it completely, then the daily eighty-percent limit returns.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f2f4f5"/><stop offset="1" stop-color="#dfe7ec"/></linearGradient>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f4f6f7"/><stop offset="1" stop-color="#e2eaee"/></linearGradient>
     <linearGradient id="charge" x2="0" y2="1"><stop stop-color="#38b87c"/><stop offset="1" stop-color="#2879ff"/></linearGradient>
     <style>
-      .title{font:600 42px Manrope,sans-serif;fill:#1c2428}.sub{font:20px 'IBM Plex Mono',monospace;fill:#53636b}.label{font:600 19px Manrope,sans-serif;fill:#1c2428}.small{font:14px 'IBM Plex Mono',monospace;fill:#53636b}.card{fill:#f8fafb;stroke:#bdcbd2;stroke-width:2}
+      .title{font:650 40px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#1c2428}.sub{font:20px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#53636b}.label{font:600 18px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#1c2428}.small{font:14px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#53636b}.percent{font:650 54px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#f8fafb}.card{fill:#f8fafb;stroke:#bdcbd2;stroke-width:2}.motion{}.reduced{display:none}@media(prefers-reduced-motion:reduce){.motion{display:none}.reduced{display:inline}}
     </style>
   </defs>
   <rect width="1400" height="670" fill="url(#bg)"/>
-  <text x="70" y="78" class="title">Dente</text>
-  <text x="70" y="112" class="sub">Precision charging. Local by design.</text>
-  <g transform="translate(70 180)">
-    <rect x="0" y="0" width="360" height="280" rx="24" fill="#1c2428"/>
-    <rect x="360" y="90" width="24" height="100" rx="8" fill="#1c2428"/>
-    <rect x="18" y="18" width="324" height="244" rx="13" fill="#f8fafb"/>
-    <g transform="translate(34 34)">
-      <rect width="292" height="212" rx="6" fill="#e5ecef"/>
-      <rect width="234" height="212" rx="6" fill="url(#charge)"/>
-      <path d="M234 0V212" stroke="#f4b64c" stroke-width="4" stroke-dasharray="10 8"/>
-      <text x="117" y="116" text-anchor="middle" style="font:600 56px Manrope,sans-serif;fill:#f8fafb">80%</text>
-      <text x="117" y="146" text-anchor="middle" class="small">daily charge limit</text>
+  <text x="64" y="72" class="title">Dente</text>
+  <text x="64" y="106" class="sub">The charge you asked for. Nothing else.</text>
+
+  <g transform="translate(80 168)">
+    <rect width="390" height="294" rx="26" fill="#1c2428"/>
+    <rect x="390" y="96" width="24" height="102" rx="8" fill="#1c2428"/>
+    <rect x="18" y="18" width="354" height="258" rx="14" fill="#f8fafb"/>
+    <g transform="translate(36 36)">
+      <rect width="318" height="222" rx="7" fill="#e5ecef"/>
+      <g class="motion">
+        <rect width="197" height="222" rx="7" fill="url(#charge)">
+          <animate attributeName="width" values="197;254;254;318;318;254" keyTimes="0;.25;.45;.65;.78;1" dur="14s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <g class="reduced"><rect width="254" height="222" rx="7" fill="url(#charge)"/></g>
+      <path d="M254 0V222" stroke="#f4b64c" stroke-width="4" stroke-dasharray="9 7"/>
+      <text x="254" y="210" text-anchor="middle" class="small" style="fill:#fff;paint-order:stroke;stroke:#1c2428;stroke-width:3px;stroke-linejoin:round">80% limit</text>
+      <g class="motion">
+        <text x="118" y="128" text-anchor="middle" class="percent">62%<animate attributeName="opacity" values="1;0;0;0;0;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/></text>
+        <text x="118" y="128" text-anchor="middle" class="percent" opacity="0">76%<animate attributeName="opacity" values="0;1;0;0;0;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/></text>
+        <text x="118" y="128" text-anchor="middle" class="percent" opacity="0">80%<animate attributeName="opacity" values="0;0;1;0;0;1" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/></text>
+        <text x="118" y="128" text-anchor="middle" class="percent" opacity="0">100%<animate attributeName="opacity" values="0;0;0;1;0;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/></text>
+      </g>
+      <g class="reduced"><text x="118" y="128" text-anchor="middle" class="percent">80%</text></g>
     </g>
-    <rect x="0" y="310" width="360" height="48" rx="6" fill="#d5dfe4"/>
-    <rect x="0" y="310" width="288" height="48" rx="6" fill="#2879ff"/>
+    <text x="0" y="338" class="label">MacBook battery</text>
+    <text x="0" y="366" class="small">Local control through IOKit / SMC</text>
   </g>
-  <g transform="translate(570 175)">
-    <g><rect width="310" height="112" rx="5" class="card"/><text x="24" y="40" class="label">Top Up</text><text x="24" y="70" class="small">100% once, then back to your limit</text></g>
-    <g transform="translate(340)"><rect width="310" height="112" rx="5" class="card"/><text x="24" y="40" class="label">Sailing</text><text x="24" y="70" class="small">Drift, then recharge on your threshold</text></g>
-    <g transform="translate(0 142)"><rect width="310" height="112" rx="5" class="card"/><text x="24" y="40" class="label">Heat protection</text><text x="24" y="70" class="small">Charging pauses to protect the battery</text><circle cx="274" cy="34" r="7" fill="#f4b64c"/></g>
-    <g transform="translate(340 142)"><rect width="310" height="112" rx="5" class="card"/><text x="24" y="40" class="label">Adapter control</text><text x="24" y="70" class="small">Discharge while plugged in</text></g>
-    <g transform="translate(0 284)"><rect width="650" height="112" rx="5" class="card"/><text x="24" y="40" class="label">No account. No remote service.</text><text x="24" y="70" class="small">SwiftUI · local batt engine · IOKit / SMC</text></g>
+
+  <g transform="translate(610 168)">
+    <g>
+      <rect width="650" height="92" rx="8" class="card"/>
+      <circle cx="38" cy="46" r="12" fill="#2879ff"/>
+      <text x="70" y="40" class="label">Daily limit</text>
+      <text x="70" y="66" class="small">Stop at 80%, then hold there</text>
+    </g>
+    <g transform="translate(0 112)">
+      <rect width="650" height="92" rx="8" class="card"/>
+      <circle cx="38" cy="46" r="12" fill="#38b87c"/>
+      <text x="70" y="40" class="label">Top Up</text>
+      <text x="70" y="66" class="small">Fill once, then restore the limit</text>
+      <g class="motion"><rect x="606" y="18" width="28" height="56" rx="6" fill="#38b87c" opacity="0"><animate attributeName="opacity" values="0;0;0;1;0;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <g transform="translate(0 224)">
+      <rect width="650" height="92" rx="8" class="card"/>
+      <circle cx="38" cy="46" r="12" fill="#f4b64c"/>
+      <text x="70" y="40" class="label">Heat protection</text>
+      <text x="70" y="66" class="small">Pause charging when the battery needs it</text>
+    </g>
+    <g transform="translate(0 336)">
+      <rect width="650" height="92" rx="8" class="card"/>
+      <path d="M26 50h24M38 38v24" stroke="#53636b" stroke-width="3" stroke-linecap="round"/>
+      <text x="70" y="40" class="label">Sailing and adapter control</text>
+      <text x="70" y="66" class="small">Deliberate charging, even while plugged in</text>
+    </g>
   </g>
-  <rect x="0" y="310" width="288" height="48" rx="6" fill="#2879ff" opacity=".25">
-    <animate attributeName="width" values="288;360;288" dur="6s" repeatCount="indefinite"/>
-  </rect>
-  <circle cx="12" cy="334" r="6" fill="#f8fafb">
-    <animate attributeName="cx" values="12;348;12" dur="6s" repeatCount="indefinite"/>
-  </circle>
+
+  <g transform="translate(80 590)" class="motion">
+    <text class="label">Charging toward the 80% daily limit<animate attributeName="opacity" values="1;0;0;0;0;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/></text>
+    <text class="label" opacity="0">76% · still charging<animate attributeName="opacity" values="0;1;0;0;0;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/></text>
+    <text class="label" opacity="0">80% reached · charging paused<animate attributeName="opacity" values="0;0;1;0;0;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/></text>
+    <text class="label" opacity="0">Top Up · filling to 100% once<animate attributeName="opacity" values="0;0;0;1;0;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/></text>
+    <text class="label" opacity="0">Daily limit restored<animate attributeName="opacity" values="0;0;0;0;1;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="14s" repeatCount="indefinite"/></text>
+  </g>
+  <g class="reduced" transform="translate(80 590)"><text class="label">80% reached · charging paused</text></g>
+  <text x="1320" y="610" text-anchor="end" class="small">Synthetic battery</text>
 </svg>

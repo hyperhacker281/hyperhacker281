@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="670" viewBox="0 0 1400 670" role="img" aria-labelledby="title desc">
+  <title id="title">CareRelay — a patient request moving through a consent-aware network</title>
+  <desc id="desc">A synthetic patient request advances from the patient hub to the registry for consent, a family clinic, a diagnostics lab, and an insurer. Each step completes before the next begins.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#241922"/><stop offset="1" stop-color="#34222d"/></linearGradient>
+    <style>
+      .title{font:650 38px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#fbf4ec}.sub{font:19px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#c6b4bd}.name{font:600 17px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#fbf4ec}.small{font:13px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#c6b4bd}.step{font:600 17px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#fbf4ec}.node{fill:#30212b;stroke:#684757;stroke-width:2}.clay{fill:#c85d3a}.cream{fill:#fbf4ec}.green{fill:#9bc49b}.motion{}.reduced{display:none}@media(prefers-reduced-motion:reduce){.motion{display:none}.reduced{display:inline}}
+    </style>
+  </defs>
+  <rect width="1400" height="670" fill="url(#bg)"/>
+  <text x="64" y="70" class="title">CareRelay</text>
+  <text x="64" y="104" class="sub">One request. Explicit consent. The right care, step by step.</text>
+  <text x="1336" y="74" text-anchor="end" class="small">Synthetic patient journey</text>
+
+  <path d="M190 332H1190" stroke="#684757" stroke-width="3" fill="none"/>
+  <path d="M190 332H1190" stroke="#c85d3a" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2 15" fill="none"/>
+
+  <!-- Patient hub -->
+  <g transform="translate(190 332)">
+    <circle r="60" class="node"/>
+    <text text-anchor="middle" y="-4" class="name">Patient</text>
+    <text text-anchor="middle" y="20" class="name">hub</text>
+    <text text-anchor="middle" y="94" class="small">Maria asks for care</text>
+  </g>
+  <!-- Registry -->
+  <g transform="translate(440 332)">
+    <circle r="60" class="node"/>
+    <path d="M-13-4v-12a13 13 0 0126 0v12M-18-4h36v28h-36z" fill="none" stroke="#fbf4ec" stroke-width="3"/>
+    <text text-anchor="middle" y="94" class="small">Care Registry</text>
+    <text text-anchor="middle" y="116" class="small">consent check</text>
+  </g>
+  <!-- Clinic -->
+  <g transform="translate(690 332)">
+    <circle r="60" class="node"/>
+    <path d="M-22 0h44M0-22v44" stroke="#fbf4ec" stroke-width="4" stroke-linecap="round"/>
+    <text text-anchor="middle" y="94" class="small">Family Clinic</text>
+    <text text-anchor="middle" y="116" class="small">appointment</text>
+  </g>
+  <!-- Lab -->
+  <g transform="translate(940 332)">
+    <circle r="60" class="node"/>
+    <path d="M-20-20h40M-10-20v22l-14 24h48L10 2V-20" fill="none" stroke="#fbf4ec" stroke-width="3" stroke-linejoin="round"/>
+    <text text-anchor="middle" y="94" class="small">Diagnostics lab</text>
+    <text text-anchor="middle" y="116" class="small">test reservation</text>
+  </g>
+  <!-- Insurer -->
+  <g transform="translate(1190 332)">
+    <circle r="60" class="node"/>
+    <path d="M-24-8L0-24 24-8 0 24zM-12-6h24M0-16v22" fill="none" stroke="#fbf4ec" stroke-width="3"/>
+    <text text-anchor="middle" y="94" class="small">Insurer</text>
+    <text text-anchor="middle" y="116" class="small">coverage answer</text>
+  </g>
+
+  <!-- One consent packet advances through each organisation. -->
+  <g class="motion">
+    <g>
+      <animateMotion path="M190 332H1190" dur="18s" repeatCount="indefinite" keyPoints="0;0;.25;.25;.5;.5;.75;.75;1;1" keyTimes="0;.08;.2;.3;.4;.5;.6;.7;.82;1" calcMode="linear"/>
+      <rect x="-48" y="-25" width="96" height="50" rx="12" fill="#fbf4ec"/>
+      <text x="0" y="7" text-anchor="middle" style="font:700 18px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#6b3c42">CR</text>
+    </g>
+  </g>
+
+  <!-- Completion markers remain after each checkpoint. -->
+  <g class="motion" fill="#9bc49b">
+    <circle cx="440" cy="274" r="13" opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;.22;1" dur="18s" repeatCount="indefinite" calcMode="discrete"/></circle>
+    <circle cx="690" cy="274" r="13" opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;.42;1" dur="18s" repeatCount="indefinite" calcMode="discrete"/></circle>
+    <circle cx="940" cy="274" r="13" opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;.62;1" dur="18s" repeatCount="indefinite" calcMode="discrete"/></circle>
+    <circle cx="1190" cy="274" r="13" opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;.84;1" dur="18s" repeatCount="indefinite" calcMode="discrete"/></circle>
+  </g>
+
+  <g transform="translate(64 520)">
+    <rect width="1000" height="94" rx="12" fill="#fbf4ec"/>
+    <g class="motion">
+      <text x="28" y="38" class="step" style="fill:#6b3c42">01 · “I’ve had chest pain since this morning.”<animate attributeName="opacity" values="1;0;0;0;0;0;0" keyTimes="0;.16;.32;.48;.64;.8;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/></text>
+      <text x="28" y="38" class="step" style="fill:#6b3c42" opacity="0">02 · Registry confirms Maria’s consent<animate attributeName="opacity" values="0;1;0;0;0;0;0" keyTimes="0;.16;.32;.48;.64;.8;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/></text>
+      <text x="28" y="38" class="step" style="fill:#6b3c42" opacity="0">03 · Family Clinic offers an appointment<animate attributeName="opacity" values="0;0;1;0;0;0;0" keyTimes="0;.16;.32;.48;.64;.8;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/></text>
+      <text x="28" y="38" class="step" style="fill:#6b3c42" opacity="0">04 · Lab reserves the requested test<animate attributeName="opacity" values="0;0;0;1;0;0;0" keyTimes="0;.16;.32;.48;.64;.8;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/></text>
+      <text x="28" y="38" class="step" style="fill:#6b3c42" opacity="0">05 · Insurer answers the coverage question<animate attributeName="opacity" values="0;0;0;0;1;0;0" keyTimes="0;.16;.32;.48;.64;.8;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/></text>
+      <text x="28" y="38" class="step" style="fill:#6b3c42" opacity="0">Journey complete · every exchange consented<animate attributeName="opacity" values="0;0;0;0;0;1;0" keyTimes="0;.16;.32;.48;.64;.8;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/></text>
+      <text x="28" y="68" class="small" style="fill:#80636d">Only the records Maria permits move between organisations.</text>
+    </g>
+    <g class="reduced"><text x="28" y="38" class="step" style="fill:#6b3c42">Journey complete · every exchange consented</text><text x="28" y="68" class="small" style="fill:#80636d">Only the records Maria permits move between organisations.</text></g>
+  </g>
+
+  <g transform="translate(1110 520)" class="motion">
+    <rect width="226" height="94" rx="12" fill="#c85d3a"/>
+    <text x="113" y="55" text-anchor="middle" class="step">Continue</text>
+    <circle cx="196" cy="20" r="8" fill="none" stroke="#fbf4ec" stroke-width="2">
+      <animate attributeName="r" values="5;15;5" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".8;0;.8" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g class="reduced" transform="translate(1110 520)"><rect width="226" height="94" rx="12" fill="#c85d3a"/><text x="113" y="55" text-anchor="middle" class="step">Complete</text></g>
+</svg>

@@ -1,38 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="670" viewBox="0 0 1400 670" role="img" aria-label="Buds Relay: five devices connected through an animated multipoint handoff switchboard">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="670" viewBox="0 0 1400 670" role="img" aria-labelledby="title desc">
+  <title id="title">Buds Relay — a coordinated earbud handoff</title>
+  <desc id="desc">One audio signal leaves Windows, pauses while the connection is released, arrives on macOS, then continues to Android. No other objects orbit the devices.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07151f"/><stop offset="1" stop-color="#102a38"/></linearGradient>
-    <radialGradient id="glow"><stop stop-color="#75e6c2" stop-opacity=".2"/><stop offset="1" stop-color="#75e6c2" stop-opacity="0"/></radialGradient>
+    <linearGradient id="signal" x2="1"><stop stop-color="#75e6c2"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient>
     <style>
-      .title{font:600 42px 'Space Grotesk',sans-serif;fill:#eaf4f1}.sub{font:20px 'IBM Plex Mono',monospace;fill:#91a8b1}.device{font:600 20px 'Space Grotesk',sans-serif;fill:#eaf4f1}.small{font:14px 'IBM Plex Mono',monospace;fill:#91a8b1}.mint{fill:#75e6c2}.line{stroke:#24404d;stroke-width:2}.card{fill:#0b202c;stroke:#24404d;stroke-width:2}
+      .title{font:650 40px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#eef8f5}.sub{font:20px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#91a8b1}.device{font:600 19px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#eef8f1}.small{font:14px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#91a8b1}.status{font:500 18px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#c9ddd7}.outline{fill:#0b202c;stroke:#294552;stroke-width:2}.mint{fill:#75e6c2}.sky{fill:#7dd3fc}.motion{}.reduced{display:none}@media(prefers-reduced-motion:reduce){.motion{display:none}.reduced{display:inline}}
     </style>
   </defs>
   <rect width="1400" height="670" fill="url(#bg)"/>
-  <circle cx="700" cy="290" r="330" fill="url(#glow)"/>
-  <text x="70" y="78" class="title">Buds Relay</text>
-  <text x="70" y="112" class="sub">Your earbuds, already on the next screen.</text>
-  <g transform="translate(0 35)">
-    <path d="M235 290H1165M420 240L700 290L980 240M420 390L700 290L980 390" fill="none" class="line"/>
-    <path d="M420 240L700 290L980 390" fill="none" stroke="#75e6c2" stroke-opacity=".55" stroke-width="3" stroke-dasharray="8 12"/>
-    <g transform="translate(610 215)">
-      <rect x="-8" y="0" width="36" height="70" rx="18" fill="none" stroke="#eaf4f1" stroke-width="3"/>
-      <rect x="10" y="55" width="10" height="44" rx="5" fill="#75e6c2"/>
-      <rect x="128" y="0" width="36" height="70" rx="18" fill="none" stroke="#eaf4f1" stroke-width="3"/>
-      <rect x="140" y="55" width="10" height="44" rx="5" fill="#75e6c2"/>
-      <text x="-30" y="126" class="device">realme Buds Air 7</text>
-      <text x="5" y="151" class="small">Coordinated handoff</text>
-    </g>
-    <g transform="translate(80 170)"><rect width="290" height="140" rx="5" class="card"/><text x="24" y="42" class="device">iPad</text><text x="24" y="72" class="small">Reserved connection</text><circle cx="254" cy="34" r="6" class="mint"/></g>
-    <g transform="translate(320 390)"><rect width="290" height="140" rx="5" class="card"/><text x="24" y="42" class="device">Windows</text><text x="24" y="72" class="small">YouTube</text><text x="24" y="108" class="small">Ready to play</text></g>
-    <g transform="translate(555 470)"><rect width="290" height="140" rx="5" class="card"/><text x="24" y="42" class="device">macOS</text><text x="24" y="72" class="small">Design review</text><text x="24" y="108" class="small">Playing</text><circle cx="254" cy="34" r="6" class="mint"/></g>
-    <g transform="translate(790 390)"><rect width="290" height="140" rx="5" class="card"/><text x="24" y="42" class="device">Android</text><text x="24" y="72" class="small">Music</text><text x="24" y="108" class="small">Connecting next</text></g>
-    <g transform="translate(1030 170)"><rect width="290" height="140" rx="5" class="card"/><text x="24" y="42" class="device">Linux</text><text x="24" y="72" class="small">Video call</text><text x="24" y="108" class="small">Ready when you are</text></g>
+  <text x="64" y="72" class="title">Buds Relay</text>
+  <text x="64" y="106" class="sub">One pair of earbuds. One connection at a time.</text>
+
+  <!-- The earbuds stay still; only the audio connection moves. -->
+  <g transform="translate(640 132)">
+    <rect x="0" y="0" width="34" height="64" rx="17" fill="none" stroke="#eef8f1" stroke-width="3"/>
+    <rect x="11" y="52" width="10" height="34" rx="5" fill="#75e6c2"/>
+    <rect x="86" y="0" width="34" height="64" rx="17" fill="none" stroke="#eef8f1" stroke-width="3"/>
+    <rect x="97" y="52" width="10" height="34" rx="5" fill="#7dd3fc"/>
+    <text x="60" y="110" text-anchor="middle" class="small">realme Buds Air 7</text>
   </g>
-  <circle cx="700" cy="290" r="45" fill="none" stroke="#75e6c2" stroke-opacity=".22" stroke-width="2">
-    <animate attributeName="r" values="45;155" dur="4.2s" repeatCount="indefinite"/>
-    <animate attributeName="stroke-opacity" values=".35;0" dur="4.2s" repeatCount="indefinite"/>
-  </circle>
-  <circle r="7" fill="#75e6c2">
-    <animateMotion path="M420 240L700 290L980 390" dur="4.2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="4.2s" repeatCount="indefinite"/>
-  </circle>
+
+  <!-- Windows -->
+  <g transform="translate(70 248)">
+    <rect width="320" height="210" rx="18" class="outline"/>
+    <rect x="26" y="26" width="268" height="132" rx="8" fill="#102d3a" stroke="#35515d"/>
+    <rect x="42" y="44" width="112" height="14" rx="7" fill="#31515e"/>
+    <rect x="42" y="72" width="204" height="10" rx="5" fill="#294552"/>
+    <rect x="42" y="96" width="172" height="10" rx="5" fill="#294552"/>
+    <path d="M252 112l22 14-22 14z" fill="#75e6c2"/>
+    <text x="26" y="188" class="device">Windows</text>
+    <text x="214" y="188" class="small">Video</text>
+  </g>
+
+  <!-- macOS -->
+  <g transform="translate(540 248)">
+    <rect width="320" height="210" rx="18" class="outline"/>
+    <rect x="26" y="26" width="268" height="132" rx="8" fill="#102d3a" stroke="#35515d"/>
+    <circle cx="160" cy="88" r="38" fill="#173b47"/>
+    <path d="M138 88h44M160 66v44" stroke="#7dd3fc" stroke-width="4" stroke-linecap="round"/>
+    <text x="26" y="188" class="device">macOS</text>
+    <text x="174" y="188" class="small">Design review</text>
+  </g>
+
+  <!-- Android -->
+  <g transform="translate(1010 248)">
+    <rect width="320" height="210" rx="18" class="outline"/>
+    <rect x="102" y="20" width="116" height="148" rx="20" fill="#102d3a" stroke="#35515d" stroke-width="2"/>
+    <circle cx="160" cy="142" r="5" fill="#75e6c2"/>
+    <path d="M143 58l38 24-38 24z" fill="#75e6c2"/>
+    <text x="26" y="188" class="device">Android</text>
+    <text x="214" y="188" class="small">Music</text>
+  </g>
+
+  <!-- A single route with a visible release checkpoint. -->
+  <path d="M300 500H1100" fill="none" stroke="#294552" stroke-width="3" stroke-linecap="round"/>
+  <path d="M300 500H1100" fill="none" stroke="url(#signal)" stroke-opacity=".38" stroke-width="3" stroke-dasharray="3 14" stroke-linecap="round"/>
+  <g transform="translate(700 500)">
+    <circle r="19" fill="#102a38" stroke="#75e6c2" stroke-width="2"/>
+    <path d="M-6 0l5 5 10-12" fill="none" stroke="#75e6c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="42" text-anchor="middle" class="small">release confirmed</text>
+  </g>
+  <g class="motion">
+    <circle r="10" fill="url(#signal)">
+      <animateMotion path="M300 500H1100" dur="12s" repeatCount="indefinite" keyPoints="0;0;.5;.5;1;1" keyTimes="0;.16;.36;.54;.78;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.04;.8;.9;.96;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="300" cy="500" r="18" fill="none" stroke="#75e6c2" stroke-width="2">
+      <animate attributeName="r" values="12;28;12" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".6;0;.6" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g transform="translate(70 590)" class="motion">
+    <text class="status">Windows is playing<animate attributeName="opacity" values="1;0;0;0;0;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+    <text class="status" opacity="0">Windows releases the earbuds<animate attributeName="opacity" values="0;1;0;0;0;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+    <text class="status" opacity="0">macOS takes over<animate attributeName="opacity" values="0;0;1;0;0;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+    <text class="status" opacity="0">macOS releases · Android connects<animate attributeName="opacity" values="0;0;0;1;0;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+    <text class="status" opacity="0">Android is playing · handoff complete<animate attributeName="opacity" values="0;0;0;0;1;0" keyTimes="0;.18;.36;.56;.8;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+  </g>
+  <g class="reduced" transform="translate(70 590)"><text class="status">Handoff complete · Android is playing</text></g>
+  <text x="1330" y="610" text-anchor="end" class="small">Synthetic handoff</text>
 </svg>

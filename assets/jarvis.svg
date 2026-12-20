@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="670" viewBox="0 0 1400 670" role="img" aria-labelledby="title desc">
+  <title id="title">Jarvis — a voice command becomes a structured answer</title>
+  <desc id="desc">A short voice waveform becomes the command Check server health. Jarvis then reports API, database, and queue status in a structured response panel.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081321"/><stop offset="1" stop-color="#10243a"/></linearGradient>
+    <radialGradient id="core"><stop stop-color="#7dd3fc"/><stop offset="1" stop-color="#0ea5e9"/></radialGradient>
+    <style>
+      .title{font:650 40px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#edf7ff}.sub{font:20px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#91a8ba}.name{font:600 17px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#edf7ff}.small{font:14px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#91a8ba}.cyan{fill:#38bdf8}.green{fill:#75e6c2}.motion{}.reduced{display:none}@media(prefers-reduced-motion:reduce){.motion{display:none}.reduced{display:inline}}
+    </style>
+  </defs>
+  <rect width="1400" height="670" fill="url(#bg)"/>
+  <text x="64" y="72" class="title">Jarvis</text>
+  <text x="64" y="106" class="sub">Speak once. See the answer take shape.</text>
+
+  <!-- Voice input, not an endlessly spinning reactor. -->
+  <g transform="translate(100 176)">
+    <circle cx="190" cy="150" r="126" fill="#0c2033" stroke="#29465d" stroke-width="2"/>
+    <circle cx="190" cy="150" r="94" fill="none" stroke="#38bdf8" stroke-opacity=".35" stroke-width="3"/>
+    <circle cx="190" cy="150" r="54" fill="url(#core)" opacity=".18" class="motion">
+      <animate attributeName="r" values="54;54;72;54" keyTimes="0;.2;.35;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".18;.18;.45;.18" keyTimes="0;.2;.35;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <g transform="translate(104 128)" fill="#38bdf8" class="motion">
+      <rect x="0" y="22" width="10" height="28" rx="5"><animate attributeName="height" values="18;52;26;42;18" dur="2s" repeatCount="2"/><animate attributeName="y" values="27;10;33;21;27" dur="2s" repeatCount="2"/></rect>
+      <rect x="26" y="10" width="10" height="52" rx="5"><animate attributeName="height" values="42;20;56;28;42" dur="2s" repeatCount="2"/><animate attributeName="y" values="15;36;8;32;15" dur="2s" repeatCount="2"/></rect>
+      <rect x="52" y="22" width="10" height="28" rx="5"><animate attributeName="height" values="24;60;32;48;24" dur="2s" repeatCount="2"/><animate attributeName="y" values="24;6;30;18;24" dur="2s" repeatCount="2"/></rect>
+      <rect x="78" y="14" width="10" height="44" rx="5"><animate attributeName="height" values="36;18;50;24;36" dur="2s" repeatCount="2"/><animate attributeName="y" values="20;37;13;32;20" dur="2s" repeatCount="2"/></rect>
+      <rect x="104" y="24" width="10" height="24" rx="5"><animate attributeName="height" values="18;44;26;52;18" dur="2s" repeatCount="2"/><animate attributeName="y" values="27;14;31;12;27" dur="2s" repeatCount="2"/></rect>
+      <rect x="130" y="18" width="10" height="36" rx="5"><animate attributeName="height" values="28;50;20;40;28" dur="2s" repeatCount="2"/><animate attributeName="y" values="22;11;34;18;22" dur="2s" repeatCount="2"/></rect>
+    </g>
+    <text x="190" y="316" text-anchor="middle" class="small">Your voice</text>
+  </g>
+
+  <!-- Recognized command -->
+  <g transform="translate(110 516)" class="motion">
+    <rect width="410" height="70" rx="16" fill="#12304a" stroke="#38bdf8" stroke-width="2"/>
+    <text x="24" y="43" class="name">“Check server health”</text>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.18;.9;1" dur="12s" repeatCount="indefinite"/>
+  </g>
+  <g class="reduced" transform="translate(110 516)"><rect width="410" height="70" rx="16" fill="#12304a" stroke="#38bdf8" stroke-width="2"/><text x="24" y="43" class="name">“Check server health”</text></g>
+
+  <!-- Structured answer -->
+  <g transform="translate(640 154)">
+    <rect width="696" height="432" rx="20" fill="#0c2033" stroke="#29465d" stroke-width="2"/>
+    <text x="30" y="50" class="name">Server health</text>
+    <text x="30" y="78" class="small">A structured answer from your own systems</text>
+    <path d="M30 100H666" stroke="#29465d"/>
+    <g class="motion" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.38;.45;.94;1" dur="12s" repeatCount="indefinite"/>
+      <circle cx="54" cy="144" r="10" class="green"/>
+      <text x="82" y="151" class="name">API</text><text x="560" y="151" class="name">healthy</text>
+      <path d="M30 176H666" stroke="#29465d"/>
+    </g>
+    <g class="motion" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.5;.57;.94;1" dur="12s" repeatCount="indefinite"/>
+      <circle cx="54" cy="212" r="10" class="green"/>
+      <text x="82" y="219" class="name">Database</text><text x="560" y="219" class="name">healthy</text>
+      <path d="M30 244H666" stroke="#29465d"/>
+    </g>
+    <g class="motion" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.62;.69;.94;1" dur="12s" repeatCount="indefinite"/>
+      <circle cx="54" cy="280" r="10" class="cyan"/>
+      <text x="82" y="287" class="name">Queue</text><text x="520" y="287" class="name">2 jobs waiting</text>
+      <path d="M30 312H666" stroke="#29465d"/>
+    </g>
+    <g class="motion" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.76;.83;.94;1" dur="12s" repeatCount="indefinite"/>
+      <rect x="30" y="340" width="636" height="58" rx="10" fill="#12304a"/>
+      <text x="50" y="376" class="name">Answer ready · everything you need, in one view</text>
+    </g>
+    <g class="reduced">
+      <circle cx="54" cy="144" r="10" class="green"/><text x="82" y="151" class="name">API</text><text x="560" y="151" class="name">healthy</text>
+      <circle cx="54" cy="212" r="10" class="green"/><text x="82" y="219" class="name">Database</text><text x="560" y="219" class="name">healthy</text>
+      <circle cx="54" cy="280" r="10" class="cyan"/><text x="82" y="287" class="name">Queue</text><text x="520" y="287" class="name">2 jobs waiting</text>
+      <rect x="30" y="340" width="636" height="58" rx="10" fill="#12304a"/><text x="50" y="376" class="name">Answer ready · everything you need, in one view</text>
+    </g>
+  </g>
+
+  <g transform="translate(110 610)" class="motion">
+    <text class="small">Listening<animate attributeName="opacity" values="1;0;0;0;0" keyTimes="0;.18;.36;.72;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+    <text class="small" opacity="0">Understanding the command<animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;.18;.36;.72;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+    <text class="small" opacity="0">Checking services<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.18;.36;.72;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+    <text class="small" opacity="0">Answer ready<animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;.18;.36;.72;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+  </g>
+  <g class="reduced" transform="translate(110 610)"><text class="small">Answer ready</text></g>
+  <text x="1330" y="610" text-anchor="end" class="small">Synthetic response</text>
+</svg>

@@ -35,7 +35,7 @@ An Apple Silicon MacBook charging controller that puts a daily limit beside one-
 
 **[Try the battery instrument →](https://dente-battery-widget.vercel.app)**
 
-<a href="https://carerelay.manan-shah.tech/"><img src="assets/care-relay.png" alt="CareRelay: a patient request moving through a network of pharmacies, clinics, a hospital, a registry and an insurer, with the agent-to-agent transcript beside it" width="100%"></a>
+<a href="https://carerelay.manan-shah.tech/"><img src="assets/care-relay.svg" alt="CareRelay: a patient request advancing through consent, clinic, lab and insurer checkpoints" width="100%"></a>
 
 ### CareRelay — a consent-aware care network
 
@@ -45,7 +45,7 @@ One patient question crosses eleven organisations: a patient hub, care registry,
 
 **[Open the demo →](https://carerelay.manan-shah.tech/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/care-relay) &nbsp;·&nbsp; demo account `CR-1003` / `demo-rossi`
 
-<a href="https://clipvault.manan-shah.tech/"><img src="assets/clipvault.png" alt="ClipVault: sending a clip from a laptop and watching it arrive on a phone and an iPad, with the vault beside it" width="100%"></a>
+<a href="https://clipvault.manan-shah.tech/"><img src="assets/clipvault.svg" alt="ClipVault: one meeting update arriving on laptop, iPad, phone and desktop in sequence" width="100%"></a>
 
 ### ClipVault — your clipboard, on your own devices
 
@@ -55,7 +55,7 @@ Private clipboard history and a client-encrypted vault across phone, tablet, lap
 
 **[Open the demo →](https://clipvault.manan-shah.tech/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/clipvault)
 
-<a href="https://devcon.manan-shah.tech/"><img src="assets/devcon.png" alt="DevCon: a live phone screen inside the desktop app, with files, photos, messages and a control toolbar" width="100%"></a>
+<a href="https://devcon.manan-shah.tech/"><img src="assets/devcon.svg" alt="DevCon: a pointer opening Files on a mirrored phone before a document downloads" width="100%"></a>
 
 ### DevCon — one interface for your own devices
 
@@ -65,7 +65,7 @@ Control an Android phone, a Windows laptop and an iPad from one place: discover,
 
 **[Open the demo →](https://devcon.manan-shah.tech/)** &nbsp;·&nbsp; [Source](https://github.com/hyperhacker281/devcon) &nbsp;·&nbsp; demo password `demo123`
 
-<a href="https://jarvis.manan-shah.tech/"><img src="assets/jarvis.png" alt="Jarvis: a glowing voice reactor, example commands and a structured response panel" width="100%"></a>
+<a href="https://jarvis.manan-shah.tech/"><img src="assets/jarvis.svg" alt="Jarvis: a voice command becoming a structured server health answer" width="100%"></a>
 
 ### Jarvis — a voice interface for the systems you already run
 
@@ -113,6 +113,7 @@ What people say about a small town, what needs a human decision, and what the to
 ## How they are built
 
 - **The demo is the product's front end.** Each repository ships the real HTML, CSS and JavaScript, plus an in-page layer that answers API calls from sample data. No backend, scraper, mailbox or private network is reachable from the published page — the test suites assert that nothing leaves the browser.
+- **The preview animations explain real product behavior.** Their self-contained SVG source is public in [Product Animations](https://github.com/hyperhacker281/product-animations), with reduced-motion fallbacks and no external requests.
 - **Trust boundaries are explicit.** Consent tokens per organisation, encrypted vaults where the server cannot read the plaintext, capability-scoped device sessions, and a human verdict before anything leaves a review queue.
 - **Native where the browser stops.** Kotlin on Android, Swift on iOS and iPadOS, C# on Windows, sharing one protocol and one product idea with the web client.
 - **Evidence over adjectives.** Every repository documents what it does, how to run it, what the tests cover, and — in its own words — what it does not do.
